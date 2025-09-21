@@ -1,0 +1,41 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "lesson-computer-basics",
+      "description": "An illustration of a modern computer setup on a desk.",
+      "imageUrl": "https://picsum.photos/seed/l1/600/400",
+      "imageHint": "computer desk"
+    },
+    {
+      "id": "lesson-internet-safety",
+      "description": "An illustration of a shield protecting a user on the internet.",
+      "imageUrl": "https://picsum.photos/seed/l2/600/400",
+      "imageHint": "internet security"
+    },
+    {
+      "id": "lesson-ms-office",
+      "description": "Logos of Microsoft Office applications.",
+      "imageUrl": "https://picsum.photos/seed/l3/600/400",
+      "imageHint": "office software"
+    },
+    {
+      "id": "lesson-typing",
+      "description": "An illustration of hands typing on a keyboard.",
+      "imageUrl": "https://picsum.photos/seed/l4/600/400",
+      "imageHint": "typing keyboard"
+    },
+    {
+      "id": "lesson-digital-payments",
+      "description": "Illustration of a mobile phone making a contactless payment.",
+      "imageUrl": "https://picsum.photos/seed/l5/600/400",
+      "imageHint": "mobile payment"
+    },
+    {
+      "id": "lesson-cyber-hygiene",
+      "description": "Illustration of a person cleaning a digital screen.",
+      "imageUrl": "https://picsum.photos/seed/l6/600/400",
+      "imageHint": "digital hygiene"
+    }
+  ]
+}
